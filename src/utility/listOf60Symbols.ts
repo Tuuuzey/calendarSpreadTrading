@@ -1,0 +1,2 @@
+const symbols60: string[] = ['NVDA', 'MSFT', 'AAPL', 'AMZN', 'META', 'AVGO', 'GOOGL', 'GOOG', 'BRK.B', 'TSLA', 'JPM', 'WMT', 'V', 'LLY', 'ORCL', 'MA', 'NFLX', 'XOM', 'JNJ', 'COST', 'HD', 'BAC', 'PLTR', 'ABBV', 'PG', 'CVX', 'KO', 'GE', 'TMUS', 'UNH', 'CSCO', 'AMD', 'WFC', 'PM', 'CRM', 'MS', 'ABT', 'AXP', 'IBM', 'GS', 'LIN', 'MCD', 'DIS', 'RTX', 'MRK', 'T', 'PEP', 'CAT', 'UBER', 'NOW', 'VZ', 'INTU', 'TMO', 'TXN', 'BKNG', 'C', 'BA', 'BLK', 'SCHW', 'QCOM'];
+export default symbols60
